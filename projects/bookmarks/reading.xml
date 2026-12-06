@@ -12,7 +12,7 @@
     <title>Android SingleLiveEvent Redux with Kotlin Flow | by Michael Ferguson | ProAndroidDev</title>
   </bookmark>
   <bookmark href="https://developer.android.com/identity/user-data-ids" id="9">
-    <title>Best practices for unique identifiers  |  Identity  |  Android Developers</title>
+    <title>Best practices for unique identifiers  |  Identity  |  Android Developers</title>
   </bookmark>
   <bookmark href="https://android-developers.googleblog.com/2025/05/announcing-jetpack-navigation-3-for-compose.html?m=1" id="11">
     <title>Android Developers Blog: Announcing Jetpack Navigation 3</title>
@@ -25,9 +25,6 @@
   </bookmark>
   <bookmark href="https://docs.gradle.org/current/userguide/best_practices.html" id="14">
     <title>Best Practices for Authoring Gradle Builds</title>
-  </bookmark>
-  <bookmark href="https://proandroiddev.com/swipeto-explore-different-implementations-in-jetpack-compose-8c6cd59bbc3c" id="49">
-    <title></title>
   </bookmark>
   <bookmark href="https://medium.com/better-programming/understanding-the-offset-and-cursor-pagination-8ddc54d10d98" id="50">
     <title>Understanding the Offset and Cursor Pagination</title>
@@ -105,10 +102,10 @@
     <title>Android Developers Blog: Jetpack DataStore - wrap up</title>
   </bookmark>
   <bookmark href="https://developer.android.com/tools/releases/platforms" id="33">
-    <title>SDK Platform release notes  |  Android Studio  |  Android Developers</title>
+    <title>SDK Platform release notes  |  Android Studio  |  Android Developers</title>
   </bookmark>
   <bookmark href="https://developer.android.com/build/migrate-to-ksp" id="34">
-    <title>Migrate from kapt to KSP  |  Android Studio  |  Android Developers</title>
+    <title>Migrate from kapt to KSP  |  Android Studio  |  Android Developers</title>
   </bookmark>
   <bookmark href="https://habr.com/ru/companies/cian/articles/588314/" id="35">
     <title>Main Loop (Главный цикл) в Android Часть 1. Пишем свой цикл / Хабр</title>
