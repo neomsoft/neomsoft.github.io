@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :50: for Floccus bookmark sync browser extension -->
+<!--- highestId :51: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>New</title>
+  <bookmark href="https://zacsweers.github.io/metro/latest/dependency-graphs/" id="51">
+    <title>Dependency Graphs - Metro</title>
+  </bookmark>
   <bookmark href="https://proandroiddev.com/helpful-adb-commands-d195f13e93dd" id="46">
     <title>Helpful ADB commands. Almost 2 years ago I wrote a blog post… | by Michal Bialas | ProAndroidDev</title>
   </bookmark>
